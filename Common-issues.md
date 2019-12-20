@@ -6,3 +6,5 @@ This has to do with privileges. Start the launcher as an administrator by right 
 
 #### My custom maphack config keeps getting overwritten when the launcher applies patches
 The launcher downloads the default Slashdiablo maphack config if you don't specify that it should be ignored. There's an option on your game install in `Game settings` called `Override maphack config`. If you enable this the launcher won't download new maphack configs and leave your custom config on disk.
+
+#### C0005
