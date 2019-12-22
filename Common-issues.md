@@ -12,3 +12,6 @@ The launcher downloads the default Slashdiablo maphack config if you don't speci
 
 #### UNHANDLED EXCEPTION: ACCESS VIOLATION (C0000005)
 This is a common error, which is usually caused by DEP issues, try running the DEP fix and rebooting, otherwise try the Slashdiablo Discord for more help.
+
+#### CD-Rom drive error
+If you get an error saying that the Game.exe can't be found you have patched the game while running the launcher as admin, and now you're running it without admin privileges. This is causing an error because the launcher isn't allowed to run the Game.exe. Simply run the launcher as admin.
