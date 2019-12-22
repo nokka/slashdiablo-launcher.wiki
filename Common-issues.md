@@ -10,4 +10,5 @@ Did you forget to reboot?
 #### My custom maphack config keeps getting overwritten when the launcher applies patches
 The launcher downloads the default Slashdiablo maphack config if you don't specify that it should be ignored. There's an option on your game install in `Game settings` called `Override maphack config`. If you enable this the launcher won't download new maphack configs and leave your custom config on disk.
 
-#### C0005
+#### UNHANDLED EXCEPTION: ACCESS VIOLATION (C0000005)
+This is a common error, which is usually caused by DEP issues, try running the DEP fix and rebooting, otherwise try the Slashdiablo Discord for more help.
