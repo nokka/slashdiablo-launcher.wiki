@@ -1,3 +1,11 @@
+Check this list for a problem that you have encountered:
+* [I'm getting an error while launching the game](#im-getting-an-error-while-launching-the-game)
+* [I'm getting an error while running the DEP fix](#im-getting-an-error-while-running-the-dep-fix)
+* [I ran the DEP fix and I'm still getting errors](#i-ran-the-dep-fix-and-im-still-getting-errors)
+* [My custom maphack config keeps getting overwritten when the launcher applies patches](#my-custom-maphack-config-keeps-getting-overwritten-when-the-launcher-applies-patches)
+* [UNHANDLED EXCEPTION: ACCESS VIOLATION (C0000005)](#unhandled-exception-access-violation-c0000005)
+* [CD-Rom drive error](#cd-rom-drive-error)
+
 #### I'm getting an error while launching the game
 Launching games require privilege to do so, most often the problem is caused if you have installed the game in a folder that requires higher privileges like `C:\Program Files (x86)`. The problem is solved by starting the launcher in admin mode. Just right click it and click ´Run as administrator`.
 
