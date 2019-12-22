@@ -1,1 +1,4 @@
-Welcome to the slashdiablo-launcher wiki!
+Welcome to the Slashdiablo launcher wiki!
+
+-	\[[Common issues|Common issues]]
+
