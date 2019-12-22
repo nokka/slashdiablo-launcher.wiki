@@ -13,7 +13,7 @@ Launching games require privilege to do so, most often the problem is caused if 
 This has to do with privileges. Start the launcher as an administrator by right clicking it and click `Run as administator`.
 
 #### I ran the DEP fix and I'm still getting errors
-Did you forget to reboot?
+Did you forget to reboot? Otherwise run it manually, it's the `DEP_fix.bat` in your Diablo II directory.
 
 #### My custom maphack config keeps getting overwritten when the launcher applies patches
 The launcher downloads the default Slashdiablo maphack config if you don't specify that it should be ignored. There's an option on your game install in `Game settings` called `Override maphack config`. If you enable this the launcher won't download new maphack configs and leave your custom config on disk.
