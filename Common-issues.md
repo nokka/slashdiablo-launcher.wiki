@@ -26,4 +26,4 @@ This is a common error, which is usually caused by DEP issues, try running the D
 If you get an error saying that the Game.exe can't be found you have patched the game while running the launcher as admin, and now you're running it without admin privileges. This is causing an error because the launcher isn't allowed to run the Game.exe. Simply run the launcher as admin.
 
 #### An exception (C000000D) occurred during DllEntrypoint or DllMain in module
-Sometimes when closing Diablo II on Windows you will encounter this error and it is related to `glide3x.dll` but is caused by the HD mod, there is no work around available at the moment but as soon as it is, the launcher will automatically make it available for you.
+Sometimes when closing Diablo II on Windows you will encounter this error and it is related to `glide3x.dll` but is caused by the HD mod/Autoinjector, there is no work around available at the moment but as soon as it is, the launcher will automatically make it available for you.
