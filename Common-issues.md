@@ -5,6 +5,7 @@ Check this list for a problem that you have encountered:
 * [My custom maphack config keeps getting overwritten when the launcher applies patches](#my-custom-maphack-config-keeps-getting-overwritten-when-the-launcher-applies-patches)
 * [UNHANDLED EXCEPTION: ACCESS VIOLATION (C0000005)](#unhandled-exception-access-violation-c0000005)
 * [CD-Rom drive error](#cd-rom-drive-error)
+* [An exception (C000000D) occurred during DllEntrypoint or DllMain in module](#an-exception-c000000d-occurred-during-dllentrypoint-or-dllmain-in-module)
 
 #### I'm getting an error while launching the game
 Launching games require privilege to do so, most often the problem is caused if you have installed the game in a folder that requires elevated privileges like `C:\Program Files (x86)`. The problem is solved by starting the launcher in admin mode. Just right click it and click `Run as administrator`.
