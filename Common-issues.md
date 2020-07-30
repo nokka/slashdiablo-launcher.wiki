@@ -5,7 +5,7 @@ Check this list for a problem that you have encountered:
 * [UNHANDLED EXCEPTION: ACCESS VIOLATION (C0000005)](#unhandled-exception-access-violation-c0000005)
 * [CD-Rom drive error](#cd-rom-drive-error)
 * [An exception (C000000D) occurred during DllEntrypoint or DllMain in module](#an-exception-c000000d-occurred-during-dllentrypoint-or-dllmain-in-module)
-* [Issue not listed here? Or need more help?](#issue-not-listed-here?-Or-need-more-help?)
+* [Issue not listed here? Or need more help?](#issue-not-listed-here?-or-need-more-help?)
 #### Diablo II is not opening when I hit play
 This is usually due to an invalid Diablo II LOD install path. Double check you have correctly pointed the launcher to your Diablo II folder, and that you installed BOTH Diablo II and Diablo II LOD.
 
