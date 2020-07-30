@@ -1,5 +1,5 @@
 Check this list for a problem that you have encountered:
-* [Diablo II is not opening when I hit play](#Diablo II is not opening when I hit play)
+* [Diablo II is not opening when I hit play](#diablo-II-is-not-opening-when-I-hit-play)
 * [I ran the DEP fix and I'm still getting errors](#i-ran-the-dep-fix-and-im-still-getting-errors)
 * [My custom maphack config keeps getting overwritten when the launcher applies patches](#my-custom-maphack-config-keeps-getting-overwritten-when-the-launcher-applies-patches)
 * [UNHANDLED EXCEPTION: ACCESS VIOLATION (C0000005)](#unhandled-exception-access-violation-c0000005)
